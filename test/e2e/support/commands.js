@@ -9,17 +9,11 @@
   });
 
   Cypress.Commands.add("adminSignIn", () => {
-    cy.fixture("users/admin.json").as("admin");
-    cy.get("@admin").then(admin => {
-      cy.signIn(admin.user, admin.pass);
-    });
+    cy.signIn("admin", Cypress.env("ADMIN_PASSWORD"));
   });
 
   Cypress.Commands.add("userSignIn", () => {
-    cy.fixture("users/user.json").as("user");
-    cy.get("@user").then(user => {
-      cy.signIn(user.user, user.pass);
-    });
+    cy.signIn("user1", Cypress.env("USER1_PASSWORD"));
   });
 
   Cypress.Commands.add("visitPage", (path = "/", config = {}) => {
@@ -27,9 +21,9 @@
   });
 
   Cypress.Commands.add("dbReset", () => {
-    cy.exec("npm run db:seed", {
-      timeout: 6000,
-      failOnNonZeroExit: false
+    cy.exec("docker compose exec -T web node artifacts/db-reset.js", {
+      timeout: 30000,
+      failOnNonZeroExit: true
     });
   });
 

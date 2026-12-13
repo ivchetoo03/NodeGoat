@@ -1,0 +1,753 @@
+{
+    "version": "1.188.0",
+    "results": [
+        {
+            "check_id": "javascript.lang.security.audit.code-string-concat.code-string-concat",
+            "path": "/src/app/routes/contributions.js",
+            "start": {
+                "line": 32,
+                "col": 24,
+                "offset": 965
+            },
+            "end": {
+                "line": 32,
+                "col": 45,
+                "offset": 986
+            },
+            "extra": {
+                "message": "Found data from an Express or Next web request flowing to `eval`. If this data is user-controllable this can lead to execution of arbitrary system commands in the context of your application process. Avoid `eval` whenever possible.",
+                "metadata": {
+                    "interfile": true,
+                    "confidence": "HIGH",
+                    "owasp": [
+                        "A03:2021 - Injection",
+                        "A05:2025 - Injection"
+                    ],
+                    "cwe": [
+                        "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+                    ],
+                    "references": [
+                        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval",
+                        "https://nodejs.org/api/child_process.html#child_processexeccommand-options-callback",
+                        "https://www.stackhawk.com/blog/nodejs-command-injection-examples-and-prevention/",
+                        "https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html"
+                    ],
+                    "category": "security",
+                    "technology": [
+                        "node.js",
+                        "Express",
+                        "Next.js"
+                    ],
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "MEDIUM",
+                    "impact": "MEDIUM",
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Code Injection"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.lang.security.audit.code-string-concat.code-string-concat",
+                    "shortlink": "https://sg.run/96Yk"
+                },
+                "severity": "ERROR",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.lang.security.audit.code-string-concat.code-string-concat",
+            "path": "/src/app/routes/contributions.js",
+            "start": {
+                "line": 33,
+                "col": 26,
+                "offset": 1014
+            },
+            "end": {
+                "line": 33,
+                "col": 49,
+                "offset": 1037
+            },
+            "extra": {
+                "message": "Found data from an Express or Next web request flowing to `eval`. If this data is user-controllable this can lead to execution of arbitrary system commands in the context of your application process. Avoid `eval` whenever possible.",
+                "metadata": {
+                    "interfile": true,
+                    "confidence": "HIGH",
+                    "owasp": [
+                        "A03:2021 - Injection",
+                        "A05:2025 - Injection"
+                    ],
+                    "cwe": [
+                        "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+                    ],
+                    "references": [
+                        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval",
+                        "https://nodejs.org/api/child_process.html#child_processexeccommand-options-callback",
+                        "https://www.stackhawk.com/blog/nodejs-command-injection-examples-and-prevention/",
+                        "https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html"
+                    ],
+                    "category": "security",
+                    "technology": [
+                        "node.js",
+                        "Express",
+                        "Next.js"
+                    ],
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "MEDIUM",
+                    "impact": "MEDIUM",
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Code Injection"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.lang.security.audit.code-string-concat.code-string-concat",
+                    "shortlink": "https://sg.run/96Yk"
+                },
+                "severity": "ERROR",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.lang.security.audit.code-string-concat.code-string-concat",
+            "path": "/src/app/routes/contributions.js",
+            "start": {
+                "line": 34,
+                "col": 22,
+                "offset": 1061
+            },
+            "end": {
+                "line": 34,
+                "col": 41,
+                "offset": 1080
+            },
+            "extra": {
+                "message": "Found data from an Express or Next web request flowing to `eval`. If this data is user-controllable this can lead to execution of arbitrary system commands in the context of your application process. Avoid `eval` whenever possible.",
+                "metadata": {
+                    "interfile": true,
+                    "confidence": "HIGH",
+                    "owasp": [
+                        "A03:2021 - Injection",
+                        "A05:2025 - Injection"
+                    ],
+                    "cwe": [
+                        "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+                    ],
+                    "references": [
+                        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval",
+                        "https://nodejs.org/api/child_process.html#child_processexeccommand-options-callback",
+                        "https://www.stackhawk.com/blog/nodejs-command-injection-examples-and-prevention/",
+                        "https://ckarande.gitbooks.io/owasp-nodegoat-tutorial/content/tutorial/a1_-_server_side_js_injection.html"
+                    ],
+                    "category": "security",
+                    "technology": [
+                        "node.js",
+                        "Express",
+                        "Next.js"
+                    ],
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "MEDIUM",
+                    "impact": "MEDIUM",
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Code Injection"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.lang.security.audit.code-string-concat.code-string-concat",
+                    "shortlink": "https://sg.run/96Yk"
+                },
+                "severity": "ERROR",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-open-redirect.express-open-redirect",
+            "path": "/src/app/routes/index.js",
+            "start": {
+                "line": 72,
+                "col": 29,
+                "offset": 2942
+            },
+            "end": {
+                "line": 72,
+                "col": 42,
+                "offset": 2955
+            },
+            "extra": {
+                "message": "The application redirects to a URL specified by user-supplied input `req` that is not validated. This could redirect users to malicious locations. Consider using an allow-list approach to validate URLs, or warn users they are being redirected to a third-party website.",
+                "metadata": {
+                    "technology": [
+                        "express"
+                    ],
+                    "references": [
+                        "https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html"
+                    ],
+                    "cwe": [
+                        "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')"
+                    ],
+                    "category": "security",
+                    "owasp": [
+                        "A01:2021 - Broken Access Control",
+                        "A01:2025 - Broken Access Control"
+                    ],
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "MEDIUM",
+                    "confidence": "HIGH",
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Open Redirect"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-open-redirect.express-open-redirect",
+                    "shortlink": "https://sg.run/EpoP"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "generic.html-templates.security.var-in-href.var-in-href",
+            "path": "/src/app/views/profile.html",
+            "start": {
+                "line": 78,
+                "col": 24,
+                "offset": 4066
+            },
+            "end": {
+                "line": 78,
+                "col": 54,
+                "offset": 4096
+            },
+            "extra": {
+                "message": "Detected a template variable used in an anchor tag with the 'href' attribute. This allows a malicious actor to input the 'javascript:' URI and is subject to cross- site scripting (XSS) attacks. If using Flask, use 'url_for()' to safely generate a URL. If using Django, use the 'url' filter to safely generate a URL. If using Mustache, use a URL encoding library, or prepend a slash '/' to the variable for relative links (`href=\"/{{link}}\"`). You may also consider setting the Content Security Policy (CSP) header.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+                    ],
+                    "owasp": [
+                        "A07:2017 - Cross-Site Scripting (XSS)",
+                        "A03:2021 - Injection",
+                        "A05:2025 - Injection"
+                    ],
+                    "references": [
+                        "https://flask.palletsprojects.com/en/1.1.x/security/#cross-site-scripting-xss#:~:text=javascript:%20URI",
+                        "https://docs.djangoproject.com/en/3.1/ref/templates/builtins/#url",
+                        "https://github.com/pugjs/pug/issues/2952",
+                        "https://content-security-policy.com/"
+                    ],
+                    "category": "security",
+                    "technology": [
+                        "html-templates"
+                    ],
+                    "confidence": "LOW",
+                    "cwe2022-top25": true,
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "audit"
+                    ],
+                    "likelihood": "LOW",
+                    "impact": "MEDIUM",
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cross-Site-Scripting (XSS)"
+                    ],
+                    "source": "https://semgrep.dev/r/generic.html-templates.security.var-in-href.var-in-href",
+                    "shortlink": "https://sg.run/x1kP"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-cookie-settings.express-cookie-session-default-name",
+            "path": "/src/server.js",
+            "start": {
+                "line": 78,
+                "col": 13,
+                "offset": 2914
+            },
+            "end": {
+                "line": 102,
+                "col": 7,
+                "offset": 3540
+            },
+            "extra": {
+                "message": "Don’t use the default session cookie name Using the default session cookie name can open your app to attacks. The security issue posed is similar to X-Powered-By: a potential attacker can use it to fingerprint the server and target attacks accordingly.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-522: Insufficiently Protected Credentials"
+                    ],
+                    "owasp": [
+                        "A02:2017 - Broken Authentication",
+                        "A04:2021 - Insecure Design",
+                        "A06:2025 - Insecure Design"
+                    ],
+                    "source-rule-url": "https://expressjs.com/en/advanced/best-practice-security.html",
+                    "category": "security",
+                    "technology": [
+                        "express"
+                    ],
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "LOW",
+                    "confidence": "MEDIUM",
+                    "references": [
+                        "https://owasp.org/Top10/A04_2021-Insecure_Design"
+                    ],
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cryptographic Issues"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-cookie-settings.express-cookie-session-default-name",
+                    "shortlink": "https://sg.run/1Z5x"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-domain",
+            "path": "/src/server.js",
+            "start": {
+                "line": 78,
+                "col": 13,
+                "offset": 2914
+            },
+            "end": {
+                "line": 102,
+                "col": 7,
+                "offset": 3540
+            },
+            "extra": {
+                "message": "Default session middleware settings: `domain` not set. It indicates the domain of the cookie; use it to compare against the domain of the server in which the URL is being requested. If they match, then check the path attribute next.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-522: Insufficiently Protected Credentials"
+                    ],
+                    "owasp": [
+                        "A02:2017 - Broken Authentication",
+                        "A04:2021 - Insecure Design",
+                        "A06:2025 - Insecure Design"
+                    ],
+                    "source-rule-url": "https://expressjs.com/en/advanced/best-practice-security.html",
+                    "category": "security",
+                    "technology": [
+                        "express"
+                    ],
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "LOW",
+                    "confidence": "MEDIUM",
+                    "references": [
+                        "https://owasp.org/Top10/A04_2021-Insecure_Design"
+                    ],
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cryptographic Issues"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-domain",
+                    "shortlink": "https://sg.run/rd41"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-expires",
+            "path": "/src/server.js",
+            "start": {
+                "line": 78,
+                "col": 13,
+                "offset": 2914
+            },
+            "end": {
+                "line": 102,
+                "col": 7,
+                "offset": 3540
+            },
+            "extra": {
+                "message": "Default session middleware settings: `expires` not set. Use it to set expiration date for persistent cookies.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-522: Insufficiently Protected Credentials"
+                    ],
+                    "owasp": [
+                        "A02:2017 - Broken Authentication",
+                        "A04:2021 - Insecure Design",
+                        "A06:2025 - Insecure Design"
+                    ],
+                    "source-rule-url": "https://expressjs.com/en/advanced/best-practice-security.html",
+                    "category": "security",
+                    "technology": [
+                        "express"
+                    ],
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "LOW",
+                    "confidence": "MEDIUM",
+                    "references": [
+                        "https://owasp.org/Top10/A04_2021-Insecure_Design"
+                    ],
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cryptographic Issues"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-expires",
+                    "shortlink": "https://sg.run/N4eG"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-httponly",
+            "path": "/src/server.js",
+            "start": {
+                "line": 78,
+                "col": 13,
+                "offset": 2914
+            },
+            "end": {
+                "line": 102,
+                "col": 7,
+                "offset": 3540
+            },
+            "extra": {
+                "message": "Default session middleware settings: `httpOnly` not set. It ensures the cookie is sent only over HTTP(S), not client JavaScript, helping to protect against cross-site scripting attacks.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-522: Insufficiently Protected Credentials"
+                    ],
+                    "owasp": [
+                        "A02:2017 - Broken Authentication",
+                        "A04:2021 - Insecure Design",
+                        "A06:2025 - Insecure Design"
+                    ],
+                    "source-rule-url": "https://expressjs.com/en/advanced/best-practice-security.html",
+                    "category": "security",
+                    "technology": [
+                        "express"
+                    ],
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "LOW",
+                    "confidence": "MEDIUM",
+                    "references": [
+                        "https://owasp.org/Top10/A04_2021-Insecure_Design"
+                    ],
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cryptographic Issues"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-httponly",
+                    "shortlink": "https://sg.run/ydBO"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-path",
+            "path": "/src/server.js",
+            "start": {
+                "line": 78,
+                "col": 13,
+                "offset": 2914
+            },
+            "end": {
+                "line": 102,
+                "col": 7,
+                "offset": 3540
+            },
+            "extra": {
+                "message": "Default session middleware settings: `path` not set. It indicates the path of the cookie; use it to compare against the request path. If this and domain match, then send the cookie in the request.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-522: Insufficiently Protected Credentials"
+                    ],
+                    "owasp": [
+                        "A02:2017 - Broken Authentication",
+                        "A04:2021 - Insecure Design",
+                        "A06:2025 - Insecure Design"
+                    ],
+                    "source-rule-url": "https://expressjs.com/en/advanced/best-practice-security.html",
+                    "category": "security",
+                    "technology": [
+                        "express"
+                    ],
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "LOW",
+                    "confidence": "MEDIUM",
+                    "references": [
+                        "https://owasp.org/Top10/A04_2021-Insecure_Design"
+                    ],
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cryptographic Issues"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-path",
+                    "shortlink": "https://sg.run/b7pd"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        },
+        {
+            "check_id": "javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-secure",
+            "path": "/src/server.js",
+            "start": {
+                "line": 78,
+                "col": 13,
+                "offset": 2914
+            },
+            "end": {
+                "line": 102,
+                "col": 7,
+                "offset": 3540
+            },
+            "extra": {
+                "message": "Default session middleware settings: `secure` not set. It ensures the browser only sends the cookie over HTTPS.",
+                "metadata": {
+                    "cwe": [
+                        "CWE-522: Insufficiently Protected Credentials"
+                    ],
+                    "owasp": [
+                        "A02:2017 - Broken Authentication",
+                        "A04:2021 - Insecure Design",
+                        "A06:2025 - Insecure Design"
+                    ],
+                    "source-rule-url": "https://expressjs.com/en/advanced/best-practice-security.html",
+                    "category": "security",
+                    "technology": [
+                        "express"
+                    ],
+                    "cwe2021-top25": true,
+                    "subcategory": [
+                        "vuln"
+                    ],
+                    "likelihood": "HIGH",
+                    "impact": "LOW",
+                    "confidence": "MEDIUM",
+                    "references": [
+                        "https://owasp.org/Top10/A04_2021-Insecure_Design"
+                    ],
+                    "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+                    "vulnerability_class": [
+                        "Cryptographic Issues"
+                    ],
+                    "source": "https://semgrep.dev/r/javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-secure",
+                    "shortlink": "https://sg.run/9oKz"
+                },
+                "severity": "WARNING",
+                "fingerprint": "requires login",
+                "lines": "requires login",
+                "validation_state": "NO_VALIDATOR",
+                "engine_kind": "OSS"
+            }
+        }
+    ],
+    "errors": [],
+    "paths": {
+        "scanned": [
+            "/src/.dockerignore",
+            "/src/.github/workflows/e2e-test.yml",
+            "/src/.github/workflows/lint.yml",
+            "/src/.gitignore",
+            "/src/.jshintignore",
+            "/src/.jshintrc",
+            "/src/.travis.yml",
+            "/src/CODE_OF_CONDUCT.md",
+            "/src/CONTRIBUTING.md",
+            "/src/Dockerfile",
+            "/src/Gruntfile.js",
+            "/src/LICENSE",
+            "/src/Procfile",
+            "/src/README.md",
+            "/src/app/assets/js/chart/chart-data-morris.js",
+            "/src/app/assets/js/tour/redirects-steps.js",
+            "/src/app/data/allocations-dao.js",
+            "/src/app/data/benefits-dao.js",
+            "/src/app/data/contributions-dao.js",
+            "/src/app/data/memos-dao.js",
+            "/src/app/data/profile-dao.js",
+            "/src/app/data/research-dao.js",
+            "/src/app/data/user-dao.js",
+            "/src/app/routes/allocations.js",
+            "/src/app/routes/benefits.js",
+            "/src/app/routes/contributions.js",
+            "/src/app/routes/error.js",
+            "/src/app/routes/index.js",
+            "/src/app/routes/memos.js",
+            "/src/app/routes/profile.js",
+            "/src/app/routes/research.js",
+            "/src/app/routes/session.js",
+            "/src/app/routes/tutorial.js",
+            "/src/app/views/allocations.html",
+            "/src/app/views/benefits.html",
+            "/src/app/views/contributions.html",
+            "/src/app/views/dashboard.html",
+            "/src/app/views/error-template.html",
+            "/src/app/views/layout.html",
+            "/src/app/views/login.html",
+            "/src/app/views/memos.html",
+            "/src/app/views/profile.html",
+            "/src/app/views/research.html",
+            "/src/app/views/signup.html",
+            "/src/app/views/tutorial/a1.html",
+            "/src/app/views/tutorial/a10.html",
+            "/src/app/views/tutorial/a2.html",
+            "/src/app/views/tutorial/a3.html",
+            "/src/app/views/tutorial/a4.html",
+            "/src/app/views/tutorial/a5.html",
+            "/src/app/views/tutorial/a6.html",
+            "/src/app/views/tutorial/a7.html",
+            "/src/app/views/tutorial/a8.html",
+            "/src/app/views/tutorial/a9.html",
+            "/src/app/views/tutorial/layout.html",
+            "/src/app/views/tutorial/redos.html",
+            "/src/app/views/tutorial/ssrf.html",
+            "/src/app.json",
+            "/src/artifacts/cert/server.crt",
+            "/src/artifacts/cert/server.key",
+            "/src/artifacts/db-reset.js",
+            "/src/config/config.js",
+            "/src/config/env/all.js",
+            "/src/config/env/development.js",
+            "/src/config/env/production.js",
+            "/src/config/env/test.js",
+            "/src/cypress.json",
+            "/src/docker-compose.yml",
+            "/src/nginx.conf",
+            "/src/nodemon.json",
+            "/src/package-lock.json",
+            "/src/package.json",
+            "/src/server.js"
+        ]
+    },
+    "time": {
+        "rules": [],
+        "rules_parse_time": 0.7441861629486084,
+        "profiling_times": {
+            "config_time": 5.402020692825317,
+            "core_time": 3.882946252822876,
+            "ignores_time": 0.0008902549743652344,
+            "total_time": 9.302576065063477
+        },
+        "parsing_time": {
+            "total_time": 1.4299187660217285,
+            "per_file_time": {
+                "mean": 0.014299187660217283,
+                "std_dev": 0.004937196546319478
+            },
+            "very_slow_stats": {
+                "time_ratio": 0.49053474489596854,
+                "count_ratio": 0.01
+            },
+            "very_slow_files": [
+                {
+                    "fpath": "/src/package-lock.json",
+                    "ftime": 0.7014248371124268
+                }
+            ]
+        },
+        "scanning_time": {
+            "total_time": 4.924651861190796,
+            "per_file_time": {
+                "mean": 0.037592762299166374,
+                "std_dev": 0.010832190018180374
+            },
+            "very_slow_stats": {
+                "time_ratio": 0.0,
+                "count_ratio": 0.0
+            },
+            "very_slow_files": []
+        },
+        "matching_time": {
+            "total_time": 1.3508710861206055,
+            "per_file_and_rule_time": {
+                "mean": 0.013508710861206053,
+                "std_dev": 0.00029610345364008034
+            },
+            "very_slow_stats": {
+                "time_ratio": 0.0,
+                "count_ratio": 0.0
+            },
+            "very_slow_rules_on_files": []
+        },
+        "tainting_time": {
+            "total_time": 0.21521615982055664,
+            "per_def_and_rule_time": {
+                "mean": 0.002531954821418314,
+                "std_dev": 9.55738022759295e-06
+            },
+            "very_slow_stats": {
+                "time_ratio": 0.0,
+                "count_ratio": 0.0
+            },
+            "very_slow_rules_on_defs": []
+        },
+        "fixpoint_timeouts": [],
+        "prefiltering": {
+            "project_level_time": 0.0,
+            "file_level_time": 0.0,
+            "rules_with_project_prefilters_ratio": 0.0,
+            "rules_with_file_prefilters_ratio": 0.9773449920508744,
+            "rules_selected_ratio": 0.06677265500794913,
+            "rules_matched_ratio": 0.06677265500794913
+        },
+        "targets": [],
+        "total_bytes": 0,
+        "max_memory_bytes": 1370389888
+    },
+    "engine_requested": "OSS",
+    "skipped_rules": [],
+    "profiling_results": []
+}

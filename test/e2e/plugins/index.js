@@ -8,16 +8,13 @@
 // https://on.cypress.io/plugins-guide
 // ***********************************************************
 
-const { port, hostName } = require("../../../config/env/all");
-
-// This function is called when a project is opened or re-opened (e.g. due to
-// the project's config changing)
-// `on` is used to hook into various events Cypress emits
-// `config` is the resolved Cypress config
+require("dotenv").config();
 module.exports = (on, config) => {
   "use strict";
 
-  config.baseUrl = `http://${hostName}:${port}`;
+  config.baseUrl = "http://127.0.0.1:4000";
+  config.env.ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
+  config.env.USER1_PASSWORD = process.env.USER1_PASSWORD;
 
   return config;
 };
